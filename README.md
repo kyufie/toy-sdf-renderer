@@ -1,7 +1,7 @@
 # Toy SDF Renderer
 
 This is a simple CLI graphics renderer written in C++ that uses pixel shader to render some SDFs.
-This was created out of personal curiosity with minimal planning, expect some problems in runtime,
+This was created out of personal curiosity with minimal planning. Expect some problems in runtime,
 design, or implementation.
 
 ## Previews
